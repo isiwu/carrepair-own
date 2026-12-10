@@ -150,21 +150,21 @@
   text-transform: capitalize;
   font-size: 18px;
 }
-.content3 h4 a {
+.content3 div h4 a {
   text-decoration: none;
   color: #7a7a7a;
 }
-.content3 h4 a:hover {
+.content3 div h4 a:hover {
   color: #fcac00;
 }
-.content3 p {
+.content3 div p {
   color: #7a7a7a;
   font-size: 13px;
   line-height: 24px;
 }
-.contnent3  p a {
+.content3 div p a {
   color: #7a7a7a;
 }
-.content3 p a:hover {
+.content3 div p a:hover {
   color: #4c4c4c;
 }

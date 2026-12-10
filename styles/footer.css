@@ -1,3 +1,90 @@
 footer {
-  background-color: #fff;;
+  padding: 0 0 20px;
+}
+footer .middle-footer {
+  width: 960px;
+  margin: 0 auto;
+  color: #fff;
+}
+footer .middle-footer .gray {
+  background: #7a7a7a;
+  padding: 20px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+}
+footer .gray > div {
+  width: 20%
+}
+footer .gray > div h6 {
+  text-transform: capitalize;
+  font-size: 16px;
+  padding: 0px 0 14px;
+}
+footer a {
+  text-decoration: none;
+}
+.gray .contact-info div:not(:last-child), 
+.gray .tweets div:not(:last-child), 
+.gray .blog-posts div:not(:last-child) {
+  border-bottom: 1px solid #9a9a9a;
+}
+.gray .tweets div,
+.gray .blog-posts div {
+  padding: 7px 0;
+}
+.contact-info div {
+  display: flex;
+  font-size: 12px;
+  padding: 5px 0;
+}
+.contact-info div span:first-child {
+  text-transform: capitalize;
+  padding-right: 5px;
+}
+.contact-info div span {
+  color: #fff;
+  line-height: 24px;
+  display: inline-block;
+}
+.contact-info div span a.email {
+  color: #fcac00;
+}
+.tweets .tweet p a {
+  font-size: 14px;
+  line-height: 24px;
+  color: #fff;
+}
+.tweets .tweet:hover p a {
+  color: #fcac00;
+  cursor: pointer;
+}
+.tweets .tweet:hover p ~ a.date {
+  color: #f3be4b;
+  cursor: pointer;
+}
+.tweets .tweet p ~ a.date {
+  color: #fcac00;
+  font-size: 14px;
+  line-height: 24px;
+}
+.blog-posts div a {
+  color: #fcac00;
+  font-size: 14px;
+  line-height: 24px;
+}
+.blog-posts div:hover a {
+  color: #f3be4b;
+  cursor: pointer;
+}
+.stay-in-touch p {
+  font-size: 14px;
+  line-height: 24px;
+}
+.stay-in-touch p a {
+  text-decoration: none;
+  color: #fcac00;
+}
+.stay-in-touch p a:hover {
+  color: #f3be4b;
 }
