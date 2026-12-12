@@ -50,23 +50,25 @@ footer a {
 .contact-info div span a.email {
   color: #fcac00;
 }
+.tweets .tweet:hover p {
+  cursor: pointer;
+}
 .tweets .tweet p a {
   font-size: 14px;
   line-height: 24px;
   color: #fff;
 }
-.tweets .tweet:hover p a {
-  color: #fcac00;
-  cursor: pointer;
-}
-.tweets .tweet:hover p ~ a.date {
-  color: #f3be4b;
-  cursor: pointer;
-}
 .tweets .tweet p ~ a.date {
   color: #fcac00;
   font-size: 14px;
   line-height: 24px;
+  display: block;
+}
+.tweets .tweet:hover p a {
+  color: #fcac00;
+}
+.tweets .tweet:hover p ~ a.date {
+  color: #f3be4b;
 }
 .blog-posts div a {
   color: #fcac00;
@@ -75,7 +77,6 @@ footer a {
 }
 .blog-posts div:hover a {
   color: #f3be4b;
-  cursor: pointer;
 }
 .stay-in-touch p {
   font-size: 14px;
